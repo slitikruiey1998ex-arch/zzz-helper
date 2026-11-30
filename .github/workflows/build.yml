@@ -13,7 +13,10 @@ jobs:
 
       - name: Unpack project.zip
         run: |
-          if [ -f project.zip ]; then unzip -o project.zip; fi
+          if [ -f project.zip ]; then
+            rm -rf app build.gradle build.gradle.kts settings.gradle settings.gradle.kts gradle.properties
+            unzip -o project.zip
+          fi
           ls -la
 
       - uses: actions/setup-java@v4
