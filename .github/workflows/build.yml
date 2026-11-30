@@ -30,10 +30,10 @@ jobs:
         with:
           gradle-version: 8.10.2
 
-      - name: Build debug APK
+      - name: Build ZZZ APK
         run: gradle assembleDebug --no-daemon --stacktrace
 
       - uses: actions/upload-artifact@v4
         with:
-          name: zzz-helper-apk
+          name: ZZZ Build-apk
           path: app/build/outputs/apk/debug/*.apk
